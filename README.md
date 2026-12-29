@@ -1,3 +1,7 @@
+# Archived Project
+
+This fork is now archived since the feature it added has been implemented upstream.
+
 # Camera2
 
 [Camera Plus](https://github.com/Snow1226/CameraPlus) rewritten from scratch with focus on a cleaner, more optimized code base
